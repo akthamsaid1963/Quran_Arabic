@@ -1,6 +1,6 @@
 # Al-Quran — القرآن الكريم
 
-A responsive, static Quran reader for GitHub Pages. The interface supports Arabic, English, German and French, with a searchable index of all 114 surahs, Uthmani Arabic text, provider-supplied Tajweed markup, translations, Tafsir resources, reciter selection, verse playback, repeat controls and verse-level playback highlighting.
+A responsive, static Quran reader for GitHub Pages. The interface supports Arabic, English, German, French, Italian, Spanish and Russian, with a searchable index of all 114 surahs, Uthmani Arabic text, provider-supplied Tajweed markup, translations, Tafsir resources, reciter selection, verse playback, repeat controls and verse-level playback highlighting.
 
 ## Run locally
 
